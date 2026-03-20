@@ -1,0 +1,61 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.venv/
+venv/
+env/
+conda_env/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+wandb/
+runs/
+
+# Training / outputs
+output/
+outputs/
+checkpoints/
+checkpoint-*/
+save/
+saves/
+results/
+predictions/
+
+# Large model/data artifacts
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.tar
+*.tar.gz
+*.zip
+*.7z
+*.parquet
+
+# Local datasets / caches
+data/
+datasets/
+cache/
+.cache/
+
+# If you do NOT want to include these cloned repos, ignore them
+# LLaMA-factory/
+# vllm-omni/
+EOF

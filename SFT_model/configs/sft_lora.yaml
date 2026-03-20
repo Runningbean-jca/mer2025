@@ -1,0 +1,63 @@
+### model
+model_name_or_path: /models/Qwen2.5-Omni-3B
+trust_remote_code: true
+quantization_bit: 4
+deepspeed: /workspace/jca/mer2025/SFT_model/LLaMA-Factory/examples/deepspeed/ds_z2_offload_config.json
+
+# vision settings
+image_max_pixels: 14745600
+image_min_pixels: 12544
+video_max_pixels: 65536 #100352 #200000 #501760
+video_maxlen: 16 #32 # 64
+
+# performance
+flash_attn: fa2
+enable_liger_kernel: false
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 32
+lora_target: all
+
+# freeze vision encoder to stabilize training
+freeze_vision_tower: true
+freeze_multi_modal_projector: false
+freeze_language_model: false
+
+### dataset
+dataset: mer2025-sft
+dataset_dir: /workspace/jca/mer2025/SFT_model/data
+template: qwen2_omni
+cutoff_len: 3072 # 4096 # 8192       # 16384     #81920;32768
+overwrite_cache: true
+preprocessing_num_workers: 4
+
+
+### output
+output_dir: /workspace/jca/mer2025/SFT_model/output
+logging_steps: 10
+save_steps: 200
+save_total_limit: 5
+save_strategy: steps
+plot_loss: true
+overwrite_output_dir: true
+save_only_model: false
+
+
+### train
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 16 #4
+gradient_checkpointing: true
+learning_rate: 1.0e-4 #1.0e-5
+num_train_epochs: 3
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+ddp_timeout: 180000000
+
+
+### logging
+report_to: wandb
+run_name: mer2025-sft-qwen2_5_omni
