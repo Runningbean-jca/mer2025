@@ -1,0 +1,602 @@
+[
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000200.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001356.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00002092.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00002955.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003105.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003298.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003301.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003982.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00004931.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00005293.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00001325.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00010385.mp4",
+    "label": "surprise"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00015775.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00080241.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00082214.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00089286.mp4",
+    "label": "happy"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00101219.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew_00038897.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00002806.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00044483.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00060865.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00109658.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001296.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001682.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00005619.mp4",
+    "label": "happy"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew_00005780.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew_00033743.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001459.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00011340.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00006316.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00072041.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00100686.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003470.mp4",
+    "label": "surprise"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00006500.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00078354.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000703.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00004132.mp4",
+    "label": "happy"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00004042.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00104609.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000588.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000723.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00084619.mp4",
+    "label": "surprise"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000497.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001099.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00002286.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00002213.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001958.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00002770.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000226.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00076119.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00054210.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00101016.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00005148.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00004774.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001425.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00006561.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00002047.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00069515.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003113.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001068.mp4",
+    "label": "surprise"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001718.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001295.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew_00031941.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001055.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000304.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00053500.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00005056.mp4",
+    "label": "happy"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew_00030698.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000667.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00006978.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00002908.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00006643.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001439.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00006278.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew_00024463.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003228.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00097371.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00093883.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00094407.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00002045.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00013234.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00028235.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00006503.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00090645.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001058.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00070734.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00006382.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00059928.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00025748.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew_00059059.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000427.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00037278.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003987.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003713.mp4",
+    "label": "happy"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000638.mp4",
+    "label": "surprise"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00074522.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000327.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00025025.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003245.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew_00033603.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003937.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000811.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00006826.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00002516.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001344.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003580.mp4",
+    "label": "surprise"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00006965.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew_00011376.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00006069.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003162.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00075339.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003648.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00028966.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003739.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000258.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00004586.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001206.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00085848.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00047510.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00057550.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00075778.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00004535.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00005291.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000156.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00004848.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00005797.mp4",
+    "label": "worried"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00006051.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00105105.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00005189.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew_00036206.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003810.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001162.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00006186.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00005113.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000482.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00004883.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew_00010887.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew_00021087.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00103322.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00004715.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000787.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00001559.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00005542.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00114278.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew3_00101387.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000696.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00000447.mp4",
+    "label": "sad"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00004569.mp4",
+    "label": "angry"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/sample_00003325.mp4",
+    "label": "neutral"
+  },
+  {
+    "video": "/archive/public_data/MER2025_2/sft_videos/samplenew_00010873.mp4",
+    "label": "sad"
+  }
+]

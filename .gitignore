@@ -50,7 +50,7 @@ predictions/
 *.parquet
 
 # Local datasets / caches
-data/
+# data/
 datasets/
 cache/
 .cache/
